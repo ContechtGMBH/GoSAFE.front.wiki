@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home][home]
+* [GoSafe Rail][home]
 * [Visualization Platform][platform]
 
 
